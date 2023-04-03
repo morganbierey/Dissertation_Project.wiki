@@ -2,8 +2,11 @@ Timelog for Dissertation.
 
 
 Project: Coding Jutsu - Teaching pre-university students how to code.
+
 Student Name: Morgan Masichi Bierey
+
 Guid: 2508384B
+
 Supervisor: Mireilla Bakanga Ada 
 
 
