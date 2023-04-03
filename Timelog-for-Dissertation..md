@@ -32,7 +32,7 @@ Supervisor: Mireilla Bakanga Ada
 * *3 hours*  Created draft of user stories
 * *4 hours* Created requirements of the application 
 * *4 hours* created Wireframes with pen and pencil
-##Week 4
+## Week 4
 ### 21st Oct 2022 
 
 * *3 hours* Rewriting and Expanding on Requirements.
@@ -63,7 +63,7 @@ Supervisor: Mireilla Bakanga Ada
 * *2 hours* Researching and downloading dependencies of the project.
 * *3 hours* setting up backend of project models etc.
 
-##Week 8
+## Week 8
 ### 18th November 
 * *3 hours* setting up static and media directories for the project experimenting with Django backend 
 * *4 hours* creating a plan of how to work over the assessment period,
@@ -106,18 +106,18 @@ Semester 2
 * *11 hours* making online compiler work had issue of url parameters not passing the question through when clicking run code 
 ***
 
-##Week 4
+## Week 4
 ### 23rd Jan 2023
 * *10 hours* Experimented with URL mappings to automatically produce url’s for pages rather than hard coding them
 * *10 hours* Continuing working on back end of project (creating databases) as well as linking Django templates 
-##Week 5
+## Week 5
 ### 30th Jan 2022
 * *11 hours* fixing issues to do with post request on embedded compiler 
 * *4 hours* implementing additional functionality to online compiler namely registering  tab = 4 spaces functionality 
 
 
 
-##Week 6
+## Week 6
 ### 6th Feb 2023
 * *0.5 hours * create requirements.txt and upload to GitHub 
 * *10 hours* create the first version of the dashboard for the website
@@ -125,12 +125,12 @@ Semester 2
 * *0.5 hours* updating the readme file.
 * *6 hours* reading tango with Django as well as bootstrap CSS
 
-##Week 7
+## Week 7
 ### 16th Feb 2023 
 * *5 hours*  implemented user sign-up functionality.
 * *3 hours* Users can now create their own profile and add a profile image to their account.
 * *10 hours* Watched videos on YouTube. gathering content for the website.
-##Week8
+## Week8
 ###  24th Feb 2023
 * *4 hours* creating heading and footer for the home page.
 * *2 hours* fixing login error due to uploading a picture.
@@ -138,7 +138,7 @@ Semester 2
 * *2 hours* making Home button update correctly.
 * *10 hours* fixing bug with embedded videos
 
-##Week 9 
+## Week 9 
 ### 1st Mar 2023
 * *4 hours* update base.html CSS
 * *13 hours* update population script to store videos of educational content 
@@ -148,7 +148,7 @@ Semester 2
 
 
 
-##Week 10
+## Week 10
 ### 8th Mar 2023
 * *4 hours* create a template for exercises 
 * *2 hours* Adding text and updating homepage to look more like wireframes
@@ -158,7 +158,7 @@ Semester 2
 * *0.5 hours*  add motivational video to homepage 
 
 ## week 11 finish development week 
-###14th March 2023
+### 14th March 2023
 * *12 hours* generate a new exercise page based on the URL clicked
 * * 4 hours* display block on all videos
 * *1.5 hours* update about this page.
@@ -168,13 +168,14 @@ Semester 2
 * *3 hours* update admin page to register topics and tutorials 
 * *6 hours* writing design chapter 
 
-##Week 12
+## Week 12
 ### 21st March 2023
 * *18 hours* Finish the design and Analyses chapter of the thesis.
 *** - got thesis reviewed 
 * *16 hours* implementation chapter 
 
-28th March 
+## week 13
+### 28th March 
 * *4 hours* implementation chapter 
 * *12 hours* conclusion 
 * *6 hours* review 
