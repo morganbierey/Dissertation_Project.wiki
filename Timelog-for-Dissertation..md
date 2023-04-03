@@ -24,7 +24,7 @@ Supervisor: Mireilla Bakanga Ada
 * *5 hours* Reading over Example projects that were provided by my supervisor
 * *0.5 hours*  reading over the ethics review and completing the ethics form.
 
-##Week 3
+## Week 3
 ### 14th oct 2022 
 
 * *4 hours*   researching technologies going to use (website)
