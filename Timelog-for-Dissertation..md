@@ -109,7 +109,7 @@ Semester 2
 ##Week 4
 ### 23rd Jan 2023
 * *10 hours* Experimented with URL mappings to automatically produce url’s for pages rather than hard coding them
-* *10 hours*Continuing working on back end of project (creating databases) as well as linking Django templates 
+* *10 hours* Continuing working on back end of project (creating databases) as well as linking Django templates 
 ##Week 5
 ### 30th Jan 2022
 * *11 hours* fixing issues to do with post request on embedded compiler 
@@ -119,32 +119,31 @@ Semester 2
 
 ##Week 6
 ### 6th Feb 2023
-* *
-0.5 hours * create requirements.txt and upload to GitHub 
+* *0.5 hours * create requirements.txt and upload to GitHub 
 * *10 hours* create the first version of the dashboard for the website
-**2 hours * fixing up the repository to look better merging, issues labels etc.
-**0.5 hours* updating the readme file.
-**6 hours* reading tango with Django as well as bootstrap CSS
+* *2 hours* fixing up the repository to look better merging, issues labels etc.
+* *0.5 hours* updating the readme file.
+* *6 hours* reading tango with Django as well as bootstrap CSS
 
 ##Week 7
 ### 16th Feb 2023 
-** 5 hours *  implemented user sign-up functionality.
-* *3 hours * Users can now create their own profile and add a profile image to their account.
-* *10 hours * Watched videos on YouTube. gathering content for the website.
+* *5 hours*  implemented user sign-up functionality.
+* *3 hours* Users can now create their own profile and add a profile image to their account.
+* *10 hours* Watched videos on YouTube. gathering content for the website.
 ##Week8
 ###  24th Feb 2023
-* *4 hours * creating heading and footer for the home page.
-**2 hours * fixing login error due to uploading a picture.
-**7 hours* writing the aim of the dissertation and abstract.
-**2 hours* making Home button update correctly.
-**10 hours** fixing bug with embedded videos
+* *4 hours* creating heading and footer for the home page.
+* *2 hours* fixing login error due to uploading a picture.
+* *7 hours* writing the aim of the dissertation and abstract.
+* *2 hours* making Home button update correctly.
+* *10 hours* fixing bug with embedded videos
 
 ##Week 9 
 ### 1st Mar 2023
-**4 hours* update base.html CSS
-**13 hours * update population script to store videos of educational content 
-**2 hours* create template page to handle embedded videos
-**6 hours** deal with iframe and post request to do with embedded videos 
+* *4 hours* update base.html CSS
+* *13 hours* update population script to store videos of educational content 
+* *2 hours* create template page to handle embedded videos
+* *6 hours* deal with iframe and post request to do with embedded videos 
 
 
 
@@ -152,7 +151,7 @@ Semester 2
 ##Week 10
 ### 8th Mar 2023
 * *4 hours* create a template for exercises 
-* * 2 hours* Adding text and updating homepage to look more like wireframes
+* *2 hours* Adding text and updating homepage to look more like wireframes
 * *3 hours* make videos align with centre of the videos webpage
 * *7 hours* update the base template to make navbar errors corrected 
 * *12 hours* update population script and add exercise content.
